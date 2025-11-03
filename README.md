@@ -1,4 +1,4 @@
-import mat
+import mate
 
 def is_fibonacci(num):
     def is_perfect_square(x):
